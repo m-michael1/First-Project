@@ -1,2 +1,1 @@
-# First-Project
-A Fullstack project for a WD Certificate.
+# Stock Portfolio website for job interview
